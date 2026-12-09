@@ -1,0 +1,35 @@
+# Build outputs
+bin/
+obj/
+dist/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.rsuser
+
+# NuGet
+packages/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temp
+*.tmp
+*.log
+
+# License / Protection / Database (private)
+VSAI/.mcp.json
+VSAI/VSAI/Other/LicenseManager.cs
+VSAI/VSAI/Other/LicenseGuard.cs
+VSAI/VSAI/Other/DataProtection.cs
+VSAI/VSAI/Other/HardwareId.cs
+VSAI/VSAI/Protection/
+VSAI/VSAI/AILogic/ModelProtection.cs
+VSAI/VSAI/Visuality/KeyWindow.xaml
+VSAI/VSAI/Visuality/KeyWindow.xaml.cs
+supabase/
