@@ -28,7 +28,7 @@ Assistente de mira com inteligência artificial para jogos FPS. Desenvolvido em 
 
 O ZYREX opera por captura de tela e movimentação de mouse — não injeta código, não lê memória, não depende de nenhum jogo específico. Funciona em qualquer FPS que rode em Windows:
 
-- Counter-Strike 2
+- Counter-Strike 2 (GC AND FACEIT)
 - Valorant
 - Apex Legends
 - Fortnite
@@ -138,4 +138,8 @@ ZYREX-IA/
 
 ## Licença
 
-Este projeto é open source. Use, modifique e distribua livremente.
+Este projeto é totalmente **gratuito** e está sendo disponibilizado de forma free para benefício de toda a comunidade.
+
+**A venda deste produto é estritamente proibida sem autorização prévia do autor.** Se alguém está vendendo o ZYREX, está fazendo de forma ilegal.
+
+Use, modifique e distribua livremente — mas nunca comercialize sem permissão.
